@@ -3,3 +3,6 @@
 не биржа
 ---
 feature1 modification
+---
+feature2 modification
+
